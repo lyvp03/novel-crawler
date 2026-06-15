@@ -1,0 +1,66 @@
+# ─── Environment & Secrets ───────────────────────────────────────────────────
+.env
+*.env.*
+!.env.example
+
+# ─── Python ──────────────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+pip-wheel-metadata/
+
+# ─── Virtual Environment ─────────────────────────────────────────────────────
+venv/
+.venv/
+env/
+ENV/
+
+# ─── Testing & Coverage ──────────────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+*.coveragerc
+.tox/
+junit*.xml
+
+# ─── Browser / Automation Data ───────────────────────────────────────────────
+.browser_data/
+
+# ─── Exported / Generated Data ───────────────────────────────────────────────
+exports/
+crawler/data/
+
+# ─── Debug & Scratch Files (root-level) ──────────────────────────────────────
+debug_*.py
+debug_*.html
+scratch_*.html
+*.html
+crawl.txt
+dump_chapter.py
+search_novel.py
+delete_story.py
+update_descriptions.py
+test_52shuku.py
+test_mongo.py
+test_parser_quick.py
+
+# ─── Planning / Internal Docs (root-level) ───────────────────────────────────
+implementation_plan*.md
+crawler_service1_plan.md
+
+# ─── IDE & OS ────────────────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.DS_Store
+Thumbs.db
+desktop.ini
+
+# ─── Logs ────────────────────────────────────────────────────────────────────
+*.log
+logs/
