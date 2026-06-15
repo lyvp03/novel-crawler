@@ -1,10 +1,10 @@
-# 📚 Crawler Service
+# Crawler Service
 
 A Telegram-bot-driven novel crawler that fetches, stores, and exports Vietnamese light novels from multiple sources into MongoDB.
 
 ---
 
-## ✨ Features
+## Features
 
 - **Multi-source crawling** — supports 69shuba and 52shuku parsers with a unified source router
 - **Discovery & scheduling** — auto-discovers hot novels and checks ongoing stories on a configurable interval
@@ -15,7 +15,7 @@ A Telegram-bot-driven novel crawler that fetches, stores, and exports Vietnamese
 
 ---
 
-## 🗂️ Project Structure
+## Project Structure
 
 ```
 crawler-service/
@@ -37,7 +37,7 @@ crawler-service/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Clone & create a virtual environment
 
@@ -91,7 +91,7 @@ See [`.env.example`](.env.example) for the full list of required and optional ke
 
 ---
 
-## 🧪 Testing
+## Testing
 
 ```bash
 pytest tests/ -v
@@ -99,7 +99,7 @@ pytest tests/ -v
 
 ---
 
-## 📦 Scripts
+## Scripts
 
 Run ad-hoc tasks from the `crawler/scripts/` layer:
 
@@ -116,7 +116,7 @@ python -m crawler.scripts.crawl_hot_novels
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Layer | Library |
 |---|---|
@@ -132,7 +132,7 @@ python -m crawler.scripts.crawl_hot_novels
 
 ---
 
-## 📝 Git Conventions
+## Git Conventions
 
 ```
 feat: add new source parser
